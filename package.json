@@ -44,7 +44,7 @@
     "globals": "^16.5.0",
     "knip": "^5.80.2",
     "prettier": "^3.7.4",
-    "turbo": "^2.7.3",
+    "turbo": "^2.9.14",
     "typescript": "^5.9.3"
   },
   "pnpm": {
